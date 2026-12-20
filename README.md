@@ -1,7 +1,7 @@
 # Deikson Camargo
 **Analista de Dados e IA na Advice Company**
 
-Desenvolvo data warehouse e pipelines de integração, painéis de metas e atendimento, relatórios operacionais e de performance e automações com IA, incluindo classificação de sentimento, assistente de consulta a base de conhecimento e resumos automáticos. Arquitetura em camadas bronze, silver e gold, com ETLs programados, validações de qualidade e monitoramento de frescor dos dados. MBA em Data Science (USP/Esalq).
+Desenvolvo data warehouse e pipelines de integração, painéis de metas e atendimento, relatórios operacionais e de performance e automações com IA, incluindo classificação de sentimento, assistente de consulta a base de conhecimento e resumos automáticos. Arquitetura medalhão, com ETLs programados, validações de qualidade e monitoramento de frescor dos dados. MBA em Data Science (USP/Esalq).
 
 ## Sobre mim
 - 💼 Business Operations Analyst
