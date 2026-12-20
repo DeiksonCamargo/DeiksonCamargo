@@ -1,7 +1,7 @@
 # Deikson Camargo
 **Analista de Dados e IA na Advice Company**
 
-Trabalho com dashboards, KPIs e automação com IA. MBA em Data Science (USP/Esalq).
+Desenvolvo dashboards, indicadores e automações com IA para apoiar a gestão e reduzir tarefas repetitivas. MBA em Data Science (USP/Esalq).
 
 ## Sobre mim
 - 💼 Business Operations Analyst
@@ -9,6 +9,9 @@ Trabalho com dashboards, KPIs e automação com IA. MBA em Data Science (USP/Esa
 - 🔧 Meu dia a dia: integração de APIs, automações com n8n, banco de dados, dashboards de performance e IA para processos internos
 - 🎯 Análise de Dados, Engenharia de IA, Analytics Engineering e Business Operations. 
 - 🐶 Fora do trabalho: livros, futebol, filmes e passeios com meu cachorro
+
+## Conquistas
+- Embaixador da Advice Company (dezembro de 2026)
 
 ## Stack
 
