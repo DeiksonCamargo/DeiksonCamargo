@@ -1,7 +1,7 @@
 # Deikson Camargo
-**Analista de Operações e Dados | Automação, APIs e IA aplicada a processos**
+**Analista de Dados e IA na Advice Company**
 
-Transformo processos manuais e dados espalhados em sistemas, dashboards e automações que a liderança usa para decidir. Vim de 13 anos em manutenção automotiva, e levo dela o hábito de procurar a **causa raiz** do problema, não só o sintoma.
+Trabalho com dashboards, KPIs e automação com IA. MBA em Data Science (USP/Esalq).
 
 ## Sobre mim
 - 💼 Business Operations Analyst
