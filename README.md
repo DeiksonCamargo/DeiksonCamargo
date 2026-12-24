@@ -45,10 +45,6 @@ Desenvolvo data warehouse e pipelines de integração, painéis de metas e atend
 - Modelagem preditiva e previsão de demanda (MBA)
 - Text Mining e NLP
 
-## Projetos
-- [Curry Company](https://github.com/DeiksonCamargo/curry_company): [uma frase: problema, ferramentas, resultado]
-- [Health Insurance](https://github.com/DeiksonCamargo/health_insurance): [uma frase: problema, ferramentas, resultado]
-
 ## Contato
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deikson-camargo/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deiksoncamargo@gmail.com)
